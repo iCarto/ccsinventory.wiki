@@ -29,7 +29,7 @@ The table _properties_ should contain as many rows as values are valid:
 <tr><td>...</td><td>...</td></tr>
 </table>
 
-Then, these values are used to populate the filters in the front page of the project and also the components of the "add form" page. In this way, adding/removing/editing the table _properties_ in CartoDB has the effect of modifying live the filters and forms in the website.
+These values are used to populate the filters in the front page of the project and also the components of the "add form" page. So with this mechanism, an administrator can add/remove/edit rows to the table _properties_ and it has the effect of modifying live the filters and forms in the website.
 
 ## How to use the Data / SQL API
 
