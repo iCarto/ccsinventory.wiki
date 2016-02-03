@@ -13,13 +13,13 @@ CommonsLabInventory is built upon the services, API and data storage that CartoD
 
 ## Properties
 
-Some fields within _database_federal_citizen_science_ have a finite set of valid values. We call this «properties» and the values are stored in the table called _properties_.
+Some fields within the table _database_federal_citizen_science_ have a finite set of valid values. We call this "properties" and the values are stored in the table _properties_.
 
 For example, "project topic" allows as valid values:
 
 Animals, Archeology, Astronomy & Space, Biology, Birds, Chemistry, Climate & Weather, Computers & Technology, Disaster Response, Ecology & Environment, Education, Food, Geology & Earth Science, Health & Medicine, Insects, Nature & Outdoors, Ocean & Water, Physics, Psychology, Science Policy, Transportation.
 
-The table properties should contain as many rows as values are valid for this property.
+The table _properties_ should contain as many rows as values are valid:
 
 <table>
 <tr><th>Property</th><th>Value</th></tr>
@@ -29,7 +29,7 @@ The table properties should contain as many rows as values are valid for this pr
 <tr><td>...</td><td>...</td></tr>
 </table>
 
-Then, these values are used to populate the filters in the front page of the project and also the components of the "add form" page.
+Then, these values are used to populate the filters in the front page of the project and also the components of the "add form" page. In this way, adding/removing/editing the table _properties_ in CartoDB has the effect of modifying live the filters and forms in the website.
 
 ## How to use the Data / SQL API
 
