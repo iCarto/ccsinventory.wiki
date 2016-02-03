@@ -22,11 +22,11 @@ Animals, Archeology, Astronomy & Space, Biology, Birds, Chemistry, Climate & Wea
 The table properties should contain as many rows as values are valid for this property.
 
 <table>
-<tr><td>Property</td><td>Value</td></tr>
-<tr><th>project_topic</th><th>Animals</th></tr>
-<tr><th>project_topic</th><th>Archeology</th></tr>
-<tr><th>project_topic</th><th>Astronomy & Space</th></tr>
-<tr><th>...</th><th>...</th></tr>
+<tr><th>Property</th><th>Value</th></tr>
+<tr><td>project_topic</td><td>Animals</td></tr>
+<tr><td>project_topic</td><td>Archeology</td></tr>
+<tr><td>project_topic</td><td>Astronomy & Space</td></tr>
+<tr><td>...</td><td>...</td></tr>
 </table>
 
 Then, these values are used to populate the filters in the front page of the project and also the components of the "add form" page.
