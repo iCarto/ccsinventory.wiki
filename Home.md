@@ -3,7 +3,7 @@
 CommonsLabInventory is built upon the services, API and data storage that CartoDB provides.
 
 * Public STIP Commons Lab account: https://inventory.cartodb.com/
-* https://inventory.cartodb.com/tables/database_federal_citizen_science/public
+  * public projects: https://inventory.cartodb.com/tables/database_federal_citizen_science/public
 
 <table>
 <tr><th>Table</th><th>Visibility</th><th>Description</th></tr>
