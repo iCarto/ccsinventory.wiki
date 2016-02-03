@@ -11,7 +11,27 @@ CommonsLabInventory is built upon the services, API and data storage that CartoD
 <tr><td>properties</td><td>Private</td><td>Stores categories ("project topic", "agency sponsor", "agency partner", "geographic scope", etc) and their valid values. It is used to populate main page filters and the insert form components.</td></tr>
 </table>
 
-## Data API / SQL API
+## Properties
+
+Some fields within _database_federal_citizen_science_ have a finite set of valid values. We call this «properties» and the values are stored in the table called _properties_.
+
+For example, "project topic" allows as valid values:
+
+Animals, Archeology, Astronomy & Space, Biology, Birds, Chemistry, Climate & Weather, Computers & Technology, Disaster Response, Ecology & Environment, Education, Food, Geology & Earth Science, Health & Medicine, Insects, Nature & Outdoors, Ocean & Water, Physics, Psychology, Science Policy, Transportation.
+
+The table properties should contain as many rows as values are valid for this property.
+
+<table>
+<tr><td>Property</td><td>Value</td></tr>
+<tr><th>project_topic</th><th>Animals</th></tr>
+<tr><th>project_topic</th><th>Archeology</th></tr>
+<tr><th>project_topic</th><th>Astronomy & Space</th></tr>
+<tr><th>...</th><th>...</th></tr>
+</table>
+
+Then, these values are used to populate the filters in the front page of the project and also the components of the "add form" page.
+
+## How to use the Data / SQL API
 
 * By means of SQL CartoDB API, the data can be used by other people/projects.
 * The documentation regarding SQL CartoDB API: http://docs.cartodb.com/cartodb-platform/sql-api/
